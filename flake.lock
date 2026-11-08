@@ -2439,22 +2439,6 @@
         "type": "github"
       }
     },
-    "nixpkgs_old": {
-      "locked": {
-        "lastModified": 1776877367,
-        "narHash": "sha256-EHq1/OX139R1RvBzOJ0aMRT3xnWyqtHBRUBuO1gFzjI=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "0726a0ecb6d4e08f6adced58726b95db924cef57",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "0726a0ecb6d4e08f6adced58726b95db924cef57",
-        "type": "github"
-      }
-    },
     "nur": {
       "inputs": {
         "flake-parts": "flake-parts_5",
@@ -2910,7 +2894,6 @@
         "kairos": "kairos",
         "navi": "navi",
         "nixpkgs": "nixpkgs_5",
-        "nixpkgs_old": "nixpkgs_old",
         "nur": "nur",
         "pacer": "pacer",
         "path-size": "path-size_2",
