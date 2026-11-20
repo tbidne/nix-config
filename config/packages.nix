@@ -111,6 +111,23 @@
     ntfs3g
   ];
 
+  # NOTE: [GPG]
+  #
+  # On rebuilding my system and trying to commit the changes, I encountered
+  # a gpg error, "gpg: signing failed: No pinentry".
+  #
+  # I tried two ways to resolve this i.e.
+  #
+  #   - adding pinentry-qt to systemPackages
+  #   - programs.gnupg.agent.pinentryPackage = inputs.pkgs.pinentry-qt
+  #
+  # While they added pinentry to the path, they didn't fix the error.
+  # What did, was running 'gpgconf --kill gpg-agent', courtesy of the
+  # following:
+  #
+  #   https://superuser.com/questions/1628782/gpg-signing-failed-no-pinentry
+  #
+  # So it seems we don't need to add pinentry manually.
   programs.gnupg.agent.enable = true;
 
   virtualisation.docker.enable = true;
