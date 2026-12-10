@@ -4,9 +4,17 @@
   inputs = {
     nixpkgs.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
 
+    flake-parts.url = "github:hercules-ci/flake-parts";
+
     home-manager.url = "github:nix-community/home-manager/master";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
-    nur.url = "github:nix-community/NUR";
+
+    nur = {
+      url = "github:nix-community/NUR";
+      inputs.flake-parts.follows = "flake-parts";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     plasma-manager = {
       url = "github:pjones/plasma-manager";
       inputs.home-manager.follows = "home-manager";
@@ -17,24 +25,20 @@
     catpuppucin.url = "github:catppuccin/kitty";
     catpuppucin.flake = false;
 
-    # my fonts
-    ringbearer.url = "github:tbidne/ringbearer/main";
-    ringbearer.inputs.nixpkgs.follows = "nixpkgs";
-    impact.url = "github:tbidne/impact/main";
-    impact.inputs.nixpkgs.follows = "nixpkgs";
-
     # my repos
-    cabal-monitor.url = "github:tbidne/cabal-monitor";
-    charon.url = "github:tbidne/charon";
-    git-search.url = "github:tbidne/git-search";
-    kairos.url = "github:tbidne/kairos";
-    pacer.url = "github:tbidne/pacer/main";
-    path-size.url = "github:tbidne/path-size";
-    pythia.url = "github:tbidne/pythia";
-    navi.url = "github:tbidne/navi";
-    shrun.url = "github:tbidne/shrun";
-    todo.url = "github:tbidne/todo";
+    my-repos = {
+      url = "path:./subflakes/my-repos";
+      inputs.flake-parts.follows = "flake-parts";
+    };
   };
+
+  # NOTE: [Rate limiting]
+  #
+  # We sometimes get rate-limited by github when updating inputs e.g. testing.
+  # To overcome this, either wait an hour, or run with a GH PAT i.e.
+  #
+  #   nix flake update [target] --option access-tokens "github.com=<token>"
+  #   nix flake update --flake ./subflakes/my-repos <repo> --option access-tokens "github.com=<token>"
 
   outputs =
     {
@@ -55,12 +59,7 @@
         };
       };
 
-      src2pkg =
-        src:
-        if src ? packages."${system}".default then
-          src.packages."${system}".default
-        else
-          src.defaultPackage."${system}";
+      mkMyRepoPkg = name: inputs'.my-repos.outputs.inputs."${name}".packages."${system}".default;
     in
     {
       nixosConfigurations = {
@@ -74,7 +73,7 @@
                 inputs = inputs' // {
                   inherit
                     pkgs
-                    src2pkg
+                    mkMyRepoPkg
                     system
                     ;
                 };

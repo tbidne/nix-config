@@ -3,276 +3,15 @@
     "algebra-simple": {
       "inputs": {
         "flake-parts": [
-          "cabal-monitor",
+          "my-repos",
           "flake-parts"
         ],
         "nix-hs-utils": [
-          "cabal-monitor",
+          "my-repos",
           "nix-hs-utils"
         ],
         "nixpkgs": [
-          "cabal-monitor",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796250066,
-        "narHash": "sha256-jeOS0UpeOepd3VWZ6B12bo2fYSYMMU7jGpjL1OkBuCY=",
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "rev": "3f797d07e724f9e1f56a8149291ec19355a29408",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "type": "github"
-      }
-    },
-    "algebra-simple_10": {
-      "inputs": {
-        "flake-parts": [
-          "todo",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "todo",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "todo",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1736903086,
-        "narHash": "sha256-gvQvQ1ZT+HlJMkNma0f0VG9zpzF50FeCDuQ4nTUKc7s=",
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "rev": "973852fc69a3bb7c0477dafcc933c14ec4cb0f75",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "type": "github"
-      }
-    },
-    "algebra-simple_2": {
-      "inputs": {
-        "flake-parts": [
-          "charon",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "charon",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "charon",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1738892617,
-        "narHash": "sha256-K/l8MIFerpM3qOkCcuIUhxBPs1sjaermx98ojLs0JzI=",
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "rev": "37ec7127fbd0f591d4539e4bf72a0badd7569181",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "type": "github"
-      }
-    },
-    "algebra-simple_3": {
-      "inputs": {
-        "flake-parts": [
-          "git-search",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "git-search",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "git-search",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796250066,
-        "narHash": "sha256-jeOS0UpeOepd3VWZ6B12bo2fYSYMMU7jGpjL1OkBuCY=",
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "rev": "3f797d07e724f9e1f56a8149291ec19355a29408",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "type": "github"
-      }
-    },
-    "algebra-simple_4": {
-      "inputs": {
-        "flake-parts": [
-          "kairos",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "kairos",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "kairos",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796250066,
-        "narHash": "sha256-jeOS0UpeOepd3VWZ6B12bo2fYSYMMU7jGpjL1OkBuCY=",
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "rev": "3f797d07e724f9e1f56a8149291ec19355a29408",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "type": "github"
-      }
-    },
-    "algebra-simple_5": {
-      "inputs": {
-        "flake-parts": [
-          "navi",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "navi",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "navi",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796250066,
-        "narHash": "sha256-jeOS0UpeOepd3VWZ6B12bo2fYSYMMU7jGpjL1OkBuCY=",
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "rev": "3f797d07e724f9e1f56a8149291ec19355a29408",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "type": "github"
-      }
-    },
-    "algebra-simple_6": {
-      "inputs": {
-        "flake-parts": [
-          "pacer",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "pacer",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "pacer",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796250066,
-        "narHash": "sha256-jeOS0UpeOepd3VWZ6B12bo2fYSYMMU7jGpjL1OkBuCY=",
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "rev": "3f797d07e724f9e1f56a8149291ec19355a29408",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "type": "github"
-      }
-    },
-    "algebra-simple_7": {
-      "inputs": {
-        "flake-parts": [
-          "path-size",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "path-size",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "path-size",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796250066,
-        "narHash": "sha256-jeOS0UpeOepd3VWZ6B12bo2fYSYMMU7jGpjL1OkBuCY=",
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "rev": "3f797d07e724f9e1f56a8149291ec19355a29408",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "type": "github"
-      }
-    },
-    "algebra-simple_8": {
-      "inputs": {
-        "flake-parts": [
-          "pythia",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "pythia",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "pythia",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796250066,
-        "narHash": "sha256-jeOS0UpeOepd3VWZ6B12bo2fYSYMMU7jGpjL1OkBuCY=",
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "rev": "3f797d07e724f9e1f56a8149291ec19355a29408",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "algebra-simple",
-        "type": "github"
-      }
-    },
-    "algebra-simple_9": {
-      "inputs": {
-        "flake-parts": [
-          "shrun",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "shrun",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "shrun",
+          "my-repos",
           "nixpkgs"
         ]
       },
@@ -293,276 +32,15 @@
     "bounds": {
       "inputs": {
         "flake-parts": [
-          "cabal-monitor",
+          "my-repos",
           "flake-parts"
         ],
         "nix-hs-utils": [
-          "cabal-monitor",
+          "my-repos",
           "nix-hs-utils"
         ],
         "nixpkgs": [
-          "cabal-monitor",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796436789,
-        "narHash": "sha256-I5PfY5zybmInFhDyfzfFA8aEQlUltpLtAKdrGLhNgUY=",
-        "owner": "tbidne",
-        "repo": "bounds",
-        "rev": "b8452a778cc438cc1de8e07a564e29cacaa333bd",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "bounds",
-        "type": "github"
-      }
-    },
-    "bounds_10": {
-      "inputs": {
-        "flake-parts": [
-          "todo",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "todo",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "todo",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1736903719,
-        "narHash": "sha256-FTet9BtDMzNUYAy6xESAC+zuXzSvKgsnYoVvZBYXSpA=",
-        "owner": "tbidne",
-        "repo": "bounds",
-        "rev": "b7ca541cfdd8564bcebe5d38456fe7abf77885b8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "bounds",
-        "type": "github"
-      }
-    },
-    "bounds_2": {
-      "inputs": {
-        "flake-parts": [
-          "charon",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "charon",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "charon",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1736903719,
-        "narHash": "sha256-FTet9BtDMzNUYAy6xESAC+zuXzSvKgsnYoVvZBYXSpA=",
-        "owner": "tbidne",
-        "repo": "bounds",
-        "rev": "b7ca541cfdd8564bcebe5d38456fe7abf77885b8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "bounds",
-        "type": "github"
-      }
-    },
-    "bounds_3": {
-      "inputs": {
-        "flake-parts": [
-          "git-search",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "git-search",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "git-search",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796436789,
-        "narHash": "sha256-I5PfY5zybmInFhDyfzfFA8aEQlUltpLtAKdrGLhNgUY=",
-        "owner": "tbidne",
-        "repo": "bounds",
-        "rev": "b8452a778cc438cc1de8e07a564e29cacaa333bd",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "bounds",
-        "type": "github"
-      }
-    },
-    "bounds_4": {
-      "inputs": {
-        "flake-parts": [
-          "kairos",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "kairos",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "kairos",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796436789,
-        "narHash": "sha256-I5PfY5zybmInFhDyfzfFA8aEQlUltpLtAKdrGLhNgUY=",
-        "owner": "tbidne",
-        "repo": "bounds",
-        "rev": "b8452a778cc438cc1de8e07a564e29cacaa333bd",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "bounds",
-        "type": "github"
-      }
-    },
-    "bounds_5": {
-      "inputs": {
-        "flake-parts": [
-          "navi",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "navi",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "navi",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796436789,
-        "narHash": "sha256-I5PfY5zybmInFhDyfzfFA8aEQlUltpLtAKdrGLhNgUY=",
-        "owner": "tbidne",
-        "repo": "bounds",
-        "rev": "b8452a778cc438cc1de8e07a564e29cacaa333bd",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "bounds",
-        "type": "github"
-      }
-    },
-    "bounds_6": {
-      "inputs": {
-        "flake-parts": [
-          "pacer",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "pacer",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "pacer",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796436789,
-        "narHash": "sha256-I5PfY5zybmInFhDyfzfFA8aEQlUltpLtAKdrGLhNgUY=",
-        "owner": "tbidne",
-        "repo": "bounds",
-        "rev": "b8452a778cc438cc1de8e07a564e29cacaa333bd",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "bounds",
-        "type": "github"
-      }
-    },
-    "bounds_7": {
-      "inputs": {
-        "flake-parts": [
-          "path-size",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "path-size",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "path-size",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796436789,
-        "narHash": "sha256-I5PfY5zybmInFhDyfzfFA8aEQlUltpLtAKdrGLhNgUY=",
-        "owner": "tbidne",
-        "repo": "bounds",
-        "rev": "b8452a778cc438cc1de8e07a564e29cacaa333bd",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "bounds",
-        "type": "github"
-      }
-    },
-    "bounds_8": {
-      "inputs": {
-        "flake-parts": [
-          "pythia",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "pythia",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "pythia",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796436789,
-        "narHash": "sha256-I5PfY5zybmInFhDyfzfFA8aEQlUltpLtAKdrGLhNgUY=",
-        "owner": "tbidne",
-        "repo": "bounds",
-        "rev": "b8452a778cc438cc1de8e07a564e29cacaa333bd",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "bounds",
-        "type": "github"
-      }
-    },
-    "bounds_9": {
-      "inputs": {
-        "flake-parts": [
-          "shrun",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "shrun",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "shrun",
+          "my-repos",
           "nixpkgs"
         ]
       },
@@ -582,15 +60,42 @@
     },
     "cabal-monitor": {
       "inputs": {
-        "algebra-simple": "algebra-simple",
-        "bounds": "bounds",
-        "effectful-libs": "effectful-libs",
-        "exception-utils": "exception-utils",
-        "flake-parts": "flake-parts",
-        "fs-utils": "fs-utils",
-        "nix-hs-utils": "nix-hs-utils",
-        "nixpkgs": "nixpkgs",
-        "relative-time": "relative-time"
+        "algebra-simple": [
+          "my-repos",
+          "algebra-simple"
+        ],
+        "bounds": [
+          "my-repos",
+          "bounds"
+        ],
+        "effectful-libs": [
+          "my-repos",
+          "effectful-libs"
+        ],
+        "exception-utils": [
+          "my-repos",
+          "exception-utils"
+        ],
+        "flake-parts": [
+          "my-repos",
+          "flake-parts"
+        ],
+        "fs-utils": [
+          "my-repos",
+          "fs-utils"
+        ],
+        "nix-hs-utils": [
+          "my-repos",
+          "nix-hs-utils"
+        ],
+        "nixpkgs": [
+          "my-repos",
+          "nixpkgs"
+        ],
+        "relative-time": [
+          "my-repos",
+          "relative-time"
+        ]
       },
       "locked": {
         "lastModified": 1796602304,
@@ -624,25 +129,61 @@
     },
     "charon": {
       "inputs": {
-        "algebra-simple": "algebra-simple_2",
-        "bounds": "bounds_2",
-        "exception-utils": "exception-utils_2",
-        "flake-parts": "flake-parts_2",
-        "fs-utils": "fs-utils_2",
-        "monad-effects": "monad-effects",
-        "nix-hs-utils": "nix-hs-utils_2",
-        "nixpkgs": "nixpkgs_2",
-        "path-size": "path-size",
-        "si-bytes": "si-bytes",
-        "smart-math": "smart-math",
-        "unicode-grapheme": "unicode-grapheme_2"
+        "algebra-simple": [
+          "my-repos",
+          "algebra-simple"
+        ],
+        "bounds": [
+          "my-repos",
+          "bounds"
+        ],
+        "exception-utils": [
+          "my-repos",
+          "exception-utils"
+        ],
+        "flake-parts": [
+          "my-repos",
+          "flake-parts"
+        ],
+        "fs-utils": [
+          "my-repos",
+          "fs-utils"
+        ],
+        "monad-effects": [
+          "my-repos",
+          "monad-effects"
+        ],
+        "nix-hs-utils": [
+          "my-repos",
+          "nix-hs-utils"
+        ],
+        "nixpkgs": [
+          "my-repos",
+          "nixpkgs"
+        ],
+        "path-size": [
+          "my-repos",
+          "path-size"
+        ],
+        "si-bytes": [
+          "my-repos",
+          "si-bytes"
+        ],
+        "smart-math": [
+          "my-repos",
+          "smart-math"
+        ],
+        "unicode-grapheme": [
+          "my-repos",
+          "unicode-grapheme"
+        ]
       },
       "locked": {
-        "lastModified": 1761785966,
-        "narHash": "sha256-Ba4bY3HdsyfC4PzM2cPjXlS4honLlpMHuzJp99INle4=",
+        "lastModified": 1796943548,
+        "narHash": "sha256-JBowR3Sx2W2eKkOVdcNXhU4QzNwNTZVVD/3UkvwFPoQ=",
         "owner": "tbidne",
         "repo": "charon",
-        "rev": "0dda68290838282e82acb2c47bd8c6e56dfe6d43",
+        "rev": "b83f9a23463595906adf6115f79191e700817f52",
         "type": "github"
       },
       "original": {
@@ -654,130 +195,40 @@
     "effectful-libs": {
       "inputs": {
         "algebra-simple": [
-          "cabal-monitor",
+          "my-repos",
           "algebra-simple"
         ],
         "bounds": [
-          "cabal-monitor",
+          "my-repos",
           "bounds"
         ],
         "exception-utils": [
-          "cabal-monitor",
+          "my-repos",
           "exception-utils"
         ],
         "flake-parts": [
-          "cabal-monitor",
+          "my-repos",
           "flake-parts"
         ],
         "fs-utils": [
-          "cabal-monitor",
+          "my-repos",
           "fs-utils"
         ],
         "nix-hs-utils": [
-          "cabal-monitor",
+          "my-repos",
           "nix-hs-utils"
         ],
         "nixpkgs": [
-          "cabal-monitor",
+          "my-repos",
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1796466956,
-        "narHash": "sha256-FJoBuC1ryuUf/40Az2PGGJdd1MbLoypHkA1ZQc+k2QY=",
+        "lastModified": 1796679472,
+        "narHash": "sha256-tRPl4pMIxX1G7z9BOnYz9Yy2U81NCMDbeXA4LV+b9gE=",
         "owner": "tbidne",
         "repo": "effectful-libs",
-        "rev": "538838193c71396c67512a87fa8b873ce3931276",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "effectful-libs",
-        "type": "github"
-      }
-    },
-    "effectful-libs_2": {
-      "inputs": {
-        "algebra-simple": [
-          "git-search",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "git-search",
-          "bounds"
-        ],
-        "exception-utils": [
-          "git-search",
-          "exception-utils"
-        ],
-        "flake-parts": [
-          "git-search",
-          "flake-parts"
-        ],
-        "fs-utils": [
-          "git-search",
-          "fs-utils"
-        ],
-        "nix-hs-utils": [
-          "git-search",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "git-search",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796466956,
-        "narHash": "sha256-FJoBuC1ryuUf/40Az2PGGJdd1MbLoypHkA1ZQc+k2QY=",
-        "owner": "tbidne",
-        "repo": "effectful-libs",
-        "rev": "538838193c71396c67512a87fa8b873ce3931276",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "effectful-libs",
-        "type": "github"
-      }
-    },
-    "effectful-libs_3": {
-      "inputs": {
-        "algebra-simple": [
-          "pacer",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "pacer",
-          "bounds"
-        ],
-        "exception-utils": [
-          "pacer",
-          "exception-utils"
-        ],
-        "flake-parts": [
-          "pacer",
-          "flake-parts"
-        ],
-        "fs-utils": [
-          "pacer",
-          "fs-utils"
-        ],
-        "nix-hs-utils": [
-          "pacer",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "pacer",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796466956,
-        "narHash": "sha256-FJoBuC1ryuUf/40Az2PGGJdd1MbLoypHkA1ZQc+k2QY=",
-        "owner": "tbidne",
-        "repo": "effectful-libs",
-        "rev": "538838193c71396c67512a87fa8b873ce3931276",
+        "rev": "518039ec920460a041e0ae87be61df1db5164365",
         "type": "github"
       },
       "original": {
@@ -789,276 +240,15 @@
     "exception-utils": {
       "inputs": {
         "flake-parts": [
-          "cabal-monitor",
+          "my-repos",
           "flake-parts"
         ],
         "nix-hs-utils": [
-          "cabal-monitor",
+          "my-repos",
           "nix-hs-utils"
         ],
         "nixpkgs": [
-          "cabal-monitor",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796439420,
-        "narHash": "sha256-jXLxby4entAecID7e7Iv+ZxiTtPTaZY1BGw4E4TQ1KQ=",
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "rev": "1951ca0dc52d8cd2105ed36a427995cfe3243a7c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "type": "github"
-      }
-    },
-    "exception-utils_10": {
-      "inputs": {
-        "flake-parts": [
-          "todo",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "todo",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "todo",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1736943426,
-        "narHash": "sha256-IYry8J3Kp8tpq3JidTq0y56NiktgpYRWoraodPhOXLI=",
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "rev": "d9d3d6061d9ad16d9840a4e5e9cdc36a498a2a82",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "type": "github"
-      }
-    },
-    "exception-utils_2": {
-      "inputs": {
-        "flake-parts": [
-          "charon",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "charon",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "charon",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1759188314,
-        "narHash": "sha256-nSg+I+JeWX8beVmfEeGERY5ZS+JboP9+ih9/L20VrQk=",
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "rev": "61a9e06a26adcca70d565105a1508a16022435a2",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "type": "github"
-      }
-    },
-    "exception-utils_3": {
-      "inputs": {
-        "flake-parts": [
-          "git-search",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "git-search",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "git-search",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796439420,
-        "narHash": "sha256-jXLxby4entAecID7e7Iv+ZxiTtPTaZY1BGw4E4TQ1KQ=",
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "rev": "1951ca0dc52d8cd2105ed36a427995cfe3243a7c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "type": "github"
-      }
-    },
-    "exception-utils_4": {
-      "inputs": {
-        "flake-parts": [
-          "kairos",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "kairos",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "kairos",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796439420,
-        "narHash": "sha256-jXLxby4entAecID7e7Iv+ZxiTtPTaZY1BGw4E4TQ1KQ=",
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "rev": "1951ca0dc52d8cd2105ed36a427995cfe3243a7c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "type": "github"
-      }
-    },
-    "exception-utils_5": {
-      "inputs": {
-        "flake-parts": [
-          "navi",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "navi",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "navi",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796439420,
-        "narHash": "sha256-jXLxby4entAecID7e7Iv+ZxiTtPTaZY1BGw4E4TQ1KQ=",
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "rev": "1951ca0dc52d8cd2105ed36a427995cfe3243a7c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "type": "github"
-      }
-    },
-    "exception-utils_6": {
-      "inputs": {
-        "flake-parts": [
-          "pacer",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "pacer",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "pacer",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796439420,
-        "narHash": "sha256-jXLxby4entAecID7e7Iv+ZxiTtPTaZY1BGw4E4TQ1KQ=",
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "rev": "1951ca0dc52d8cd2105ed36a427995cfe3243a7c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "type": "github"
-      }
-    },
-    "exception-utils_7": {
-      "inputs": {
-        "flake-parts": [
-          "path-size",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "path-size",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "path-size",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796439420,
-        "narHash": "sha256-jXLxby4entAecID7e7Iv+ZxiTtPTaZY1BGw4E4TQ1KQ=",
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "rev": "1951ca0dc52d8cd2105ed36a427995cfe3243a7c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "type": "github"
-      }
-    },
-    "exception-utils_8": {
-      "inputs": {
-        "flake-parts": [
-          "pythia",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "pythia",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "pythia",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796439420,
-        "narHash": "sha256-jXLxby4entAecID7e7Iv+ZxiTtPTaZY1BGw4E4TQ1KQ=",
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "rev": "1951ca0dc52d8cd2105ed36a427995cfe3243a7c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "exception-utils",
-        "type": "github"
-      }
-    },
-    "exception-utils_9": {
-      "inputs": {
-        "flake-parts": [
-          "shrun",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "shrun",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "shrun",
+          "my-repos",
           "nixpkgs"
         ]
       },
@@ -1079,27 +269,11 @@
     "flake-compat": {
       "flake": false,
       "locked": {
-        "lastModified": 1650374568,
-        "narHash": "sha256-Z+s0J8/r907g149rllvwhb4pKi8Wam5ij0st8PwAh+E=",
+        "lastModified": 1767039857,
+        "narHash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns=",
         "owner": "edolstra",
         "repo": "flake-compat",
-        "rev": "b4a34015c698c7793d592d66adbab377907a2be8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "edolstra",
-        "repo": "flake-compat",
-        "type": "github"
-      }
-    },
-    "flake-compat_2": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1650374568,
-        "narHash": "sha256-Z+s0J8/r907g149rllvwhb4pKi8Wam5ij0st8PwAh+E=",
-        "owner": "edolstra",
-        "repo": "flake-compat",
-        "rev": "b4a34015c698c7793d592d66adbab377907a2be8",
+        "rev": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
         "type": "github"
       },
       "original": {
@@ -1126,211 +300,16 @@
         "type": "github"
       }
     },
-    "flake-parts_10": {
-      "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_9"
-      },
-      "locked": {
-        "lastModified": 1796169493,
-        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "type": "github"
-      }
-    },
-    "flake-parts_11": {
-      "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_10"
-      },
-      "locked": {
-        "lastModified": 1736143030,
-        "narHash": "sha256-+hu54pAoLDEZT9pjHlqL9DNzWz0NbUn8NEAHP7PQPzU=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "b905f6fc23a9051a6e1b741e1438dbfc0634c6de",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "type": "github"
-      }
-    },
-    "flake-parts_2": {
-      "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_2"
-      },
-      "locked": {
-        "lastModified": 1760948891,
-        "narHash": "sha256-TmWcdiUUaWk8J4lpjzu4gCGxWY6/Ok7mOK4fIFfBuU4=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "864599284fc7c0ba6357ed89ed5e2cd5040f0c04",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "type": "github"
-      }
-    },
-    "flake-parts_3": {
-      "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_3"
-      },
-      "locked": {
-        "lastModified": 1796169493,
-        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "type": "github"
-      }
-    },
-    "flake-parts_4": {
-      "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_4"
-      },
-      "locked": {
-        "lastModified": 1796169493,
-        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "type": "github"
-      }
-    },
-    "flake-parts_5": {
-      "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_5"
-      },
-      "locked": {
-        "lastModified": 1796169493,
-        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "type": "github"
-      }
-    },
-    "flake-parts_6": {
-      "inputs": {
-        "nixpkgs-lib": [
-          "nur",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1733312601,
-        "narHash": "sha256-4pDvzqnegAfRkPwO3wmwBhVi/Sye1mzps0zHWYnP88c=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "205b12d8b7cd4802fbcb8e8ef6a0f1408781a4f9",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "type": "github"
-      }
-    },
-    "flake-parts_7": {
-      "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_6"
-      },
-      "locked": {
-        "lastModified": 1796169493,
-        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "type": "github"
-      }
-    },
-    "flake-parts_8": {
-      "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_7"
-      },
-      "locked": {
-        "lastModified": 1796169493,
-        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "type": "github"
-      }
-    },
-    "flake-parts_9": {
-      "inputs": {
-        "nixpkgs-lib": "nixpkgs-lib_8"
-      },
-      "locked": {
-        "lastModified": 1796169493,
-        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "type": "github"
-      }
-    },
     "flake-utils": {
-      "locked": {
-        "lastModified": 1659877975,
-        "narHash": "sha256-zllb8aq3YO3h8B/U0/J1WBgAL8EX5yWf5pMj3G0NAmc=",
-        "owner": "numtide",
-        "repo": "flake-utils",
-        "rev": "c0e246b9b83f637f4681389ecabcb2681b4f3af0",
-        "type": "github"
+      "inputs": {
+        "systems": "systems"
       },
-      "original": {
-        "owner": "numtide",
-        "repo": "flake-utils",
-        "type": "github"
-      }
-    },
-    "flake-utils_2": {
       "locked": {
-        "lastModified": 1659877975,
-        "narHash": "sha256-zllb8aq3YO3h8B/U0/J1WBgAL8EX5yWf5pMj3G0NAmc=",
+        "lastModified": 1794427683,
+        "narHash": "sha256-o7ey9gEilsxaifqJWnBDlYSKbNWYQYtKwDyXeZU2kaU=",
         "owner": "numtide",
         "repo": "flake-utils",
-        "rev": "c0e246b9b83f637f4681389ecabcb2681b4f3af0",
+        "rev": "cd489559845d81f673a12885576016c65cbe9363",
         "type": "github"
       },
       "original": {
@@ -1342,276 +321,15 @@
     "fs-utils": {
       "inputs": {
         "flake-parts": [
-          "cabal-monitor",
+          "my-repos",
           "flake-parts"
         ],
         "nix-hs-utils": [
-          "cabal-monitor",
+          "my-repos",
           "nix-hs-utils"
         ],
         "nixpkgs": [
-          "cabal-monitor",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796443109,
-        "narHash": "sha256-DBFV6Jh2IlODQEYtzHXNS2zavJljWLLQxMdICegNzNA=",
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "rev": "1d5e8a0686f800cd3e027c8892f3f7c8218d72b8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "type": "github"
-      }
-    },
-    "fs-utils_10": {
-      "inputs": {
-        "flake-parts": [
-          "todo",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "todo",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "todo",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1736946118,
-        "narHash": "sha256-JznH+E0C4w1su+OE2VnQjEGSRpcBu3f+afnh7L24CMg=",
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "rev": "e2273c91c411e1fe12347524065855ba8e34a481",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "type": "github"
-      }
-    },
-    "fs-utils_2": {
-      "inputs": {
-        "flake-parts": [
-          "charon",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "charon",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "charon",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1754610884,
-        "narHash": "sha256-T9fl7Mw/JeoR9bgxj1Z9MNoUFGR1G5uDL3XrBlqrko8=",
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "rev": "26136275027fd827574c5004ebd11b659d7abdab",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "type": "github"
-      }
-    },
-    "fs-utils_3": {
-      "inputs": {
-        "flake-parts": [
-          "git-search",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "git-search",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "git-search",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796443109,
-        "narHash": "sha256-DBFV6Jh2IlODQEYtzHXNS2zavJljWLLQxMdICegNzNA=",
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "rev": "1d5e8a0686f800cd3e027c8892f3f7c8218d72b8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "type": "github"
-      }
-    },
-    "fs-utils_4": {
-      "inputs": {
-        "flake-parts": [
-          "kairos",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "kairos",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "kairos",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796443109,
-        "narHash": "sha256-DBFV6Jh2IlODQEYtzHXNS2zavJljWLLQxMdICegNzNA=",
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "rev": "1d5e8a0686f800cd3e027c8892f3f7c8218d72b8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "type": "github"
-      }
-    },
-    "fs-utils_5": {
-      "inputs": {
-        "flake-parts": [
-          "navi",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "navi",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "navi",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796443109,
-        "narHash": "sha256-DBFV6Jh2IlODQEYtzHXNS2zavJljWLLQxMdICegNzNA=",
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "rev": "1d5e8a0686f800cd3e027c8892f3f7c8218d72b8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "type": "github"
-      }
-    },
-    "fs-utils_6": {
-      "inputs": {
-        "flake-parts": [
-          "pacer",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "pacer",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "pacer",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796443109,
-        "narHash": "sha256-DBFV6Jh2IlODQEYtzHXNS2zavJljWLLQxMdICegNzNA=",
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "rev": "1d5e8a0686f800cd3e027c8892f3f7c8218d72b8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "type": "github"
-      }
-    },
-    "fs-utils_7": {
-      "inputs": {
-        "flake-parts": [
-          "path-size",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "path-size",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "path-size",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796443109,
-        "narHash": "sha256-DBFV6Jh2IlODQEYtzHXNS2zavJljWLLQxMdICegNzNA=",
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "rev": "1d5e8a0686f800cd3e027c8892f3f7c8218d72b8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "type": "github"
-      }
-    },
-    "fs-utils_8": {
-      "inputs": {
-        "flake-parts": [
-          "pythia",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "pythia",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "pythia",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796443109,
-        "narHash": "sha256-DBFV6Jh2IlODQEYtzHXNS2zavJljWLLQxMdICegNzNA=",
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "rev": "1d5e8a0686f800cd3e027c8892f3f7c8218d72b8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "fs-utils",
-        "type": "github"
-      }
-    },
-    "fs-utils_9": {
-      "inputs": {
-        "flake-parts": [
-          "shrun",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "shrun",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "shrun",
+          "my-repos",
           "nixpkgs"
         ]
       },
@@ -1631,15 +349,42 @@
     },
     "git-search": {
       "inputs": {
-        "algebra-simple": "algebra-simple_3",
-        "bounds": "bounds_3",
-        "effectful-libs": "effectful-libs_2",
-        "exception-utils": "exception-utils_3",
-        "flake-parts": "flake-parts_3",
-        "fs-utils": "fs-utils_3",
-        "nix-hs-utils": "nix-hs-utils_3",
-        "nixpkgs": "nixpkgs_3",
-        "relative-time": "relative-time_2"
+        "algebra-simple": [
+          "my-repos",
+          "algebra-simple"
+        ],
+        "bounds": [
+          "my-repos",
+          "bounds"
+        ],
+        "effectful-libs": [
+          "my-repos",
+          "effectful-libs"
+        ],
+        "exception-utils": [
+          "my-repos",
+          "exception-utils"
+        ],
+        "flake-parts": [
+          "my-repos",
+          "flake-parts"
+        ],
+        "fs-utils": [
+          "my-repos",
+          "fs-utils"
+        ],
+        "nix-hs-utils": [
+          "my-repos",
+          "nix-hs-utils"
+        ],
+        "nixpkgs": [
+          "my-repos",
+          "nixpkgs"
+        ],
+        "relative-time": [
+          "my-repos",
+          "relative-time"
+        ]
       },
       "locked": {
         "lastModified": 1796622371,
@@ -1662,11 +407,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794963576,
-        "narHash": "sha256-+CPrP74GDJ63f7bgEFC9Av4hbxc7K9WUNv1ZVRifRe8=",
+        "lastModified": 1796790674,
+        "narHash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "2b13c9cb3aa20653e6f8ee0b7f8331a53ea9b0a9",
+        "rev": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
         "type": "github"
       },
       "original": {
@@ -1678,9 +423,16 @@
     },
     "impact": {
       "inputs": {
-        "flake-compat": "flake-compat",
-        "flake-utils": "flake-utils",
+        "flake-compat": [
+          "my-repos",
+          "flake-compat"
+        ],
+        "flake-utils": [
+          "my-repos",
+          "flake-utils"
+        ],
         "nixpkgs": [
+          "my-repos",
           "nixpkgs"
         ]
       },
@@ -1701,119 +453,40 @@
     },
     "kairos": {
       "inputs": {
-        "algebra-simple": "algebra-simple_4",
-        "bounds": "bounds_4",
-        "exception-utils": "exception-utils_4",
-        "flake-parts": "flake-parts_4",
-        "fs-utils": "fs-utils_4",
-        "monad-effects": "monad-effects_2",
-        "nix-hs-utils": "nix-hs-utils_4",
-        "nixpkgs": "nixpkgs_4",
-        "smart-math": "smart-math_2"
-      },
-      "locked": {
-        "lastModified": 1796616520,
-        "narHash": "sha256-4Zjn5ce+MpsXhyHEiYIcPzo88bYdO573l8gyIKzkmTM=",
-        "owner": "tbidne",
-        "repo": "kairos",
-        "rev": "089599575931f0eb910b847e1977b7220089ac43",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "kairos",
-        "type": "github"
-      }
-    },
-    "kairos_2": {
-      "inputs": {
         "algebra-simple": [
-          "navi",
+          "my-repos",
           "algebra-simple"
         ],
         "bounds": [
-          "navi",
+          "my-repos",
           "bounds"
         ],
         "exception-utils": [
-          "navi",
+          "my-repos",
           "exception-utils"
         ],
         "flake-parts": [
-          "navi",
+          "my-repos",
           "flake-parts"
         ],
         "fs-utils": [
-          "navi",
+          "my-repos",
           "fs-utils"
         ],
         "monad-effects": [
-          "navi",
+          "my-repos",
           "monad-effects"
         ],
         "nix-hs-utils": [
-          "navi",
+          "my-repos",
           "nix-hs-utils"
         ],
         "nixpkgs": [
-          "navi",
+          "my-repos",
           "nixpkgs"
         ],
         "smart-math": [
-          "navi",
-          "smart-math"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796616520,
-        "narHash": "sha256-4Zjn5ce+MpsXhyHEiYIcPzo88bYdO573l8gyIKzkmTM=",
-        "owner": "tbidne",
-        "repo": "kairos",
-        "rev": "089599575931f0eb910b847e1977b7220089ac43",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "kairos",
-        "type": "github"
-      }
-    },
-    "kairos_3": {
-      "inputs": {
-        "algebra-simple": [
-          "pythia",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "pythia",
-          "bounds"
-        ],
-        "exception-utils": [
-          "pythia",
-          "exception-utils"
-        ],
-        "flake-parts": [
-          "pythia",
-          "flake-parts"
-        ],
-        "fs-utils": [
-          "pythia",
-          "fs-utils"
-        ],
-        "monad-effects": [
-          "pythia",
-          "monad-effects"
-        ],
-        "nix-hs-utils": [
-          "pythia",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "pythia",
-          "nixpkgs"
-        ],
-        "smart-math": [
-          "pythia",
+          "my-repos",
           "smart-math"
         ]
       },
@@ -1834,133 +507,35 @@
     "monad-effects": {
       "inputs": {
         "algebra-simple": [
-          "charon",
+          "my-repos",
           "algebra-simple"
         ],
         "bounds": [
-          "charon",
+          "my-repos",
           "bounds"
         ],
         "exception-utils": [
-          "charon",
+          "my-repos",
           "exception-utils"
         ],
         "flake-parts": [
-          "charon",
+          "my-repos",
           "flake-parts"
         ],
         "fs-utils": [
-          "charon",
+          "my-repos",
           "fs-utils"
         ],
         "nix-hs-utils": [
-          "charon",
+          "my-repos",
           "nix-hs-utils"
         ],
         "nixpkgs": [
-          "charon",
+          "my-repos",
           "nixpkgs"
         ],
         "smart-math": [
-          "charon",
-          "smart-math"
-        ]
-      },
-      "locked": {
-        "lastModified": 1761507234,
-        "narHash": "sha256-ewPP9yXvS5BZffsjqkfV8KOE/oVkEB/vAChwAynrVZU=",
-        "owner": "tbidne",
-        "repo": "monad-effects",
-        "rev": "bc18a934ac4a665024e0f47fcbf10c841fecbb13",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "monad-effects",
-        "type": "github"
-      }
-    },
-    "monad-effects_2": {
-      "inputs": {
-        "algebra-simple": [
-          "kairos",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "kairos",
-          "bounds"
-        ],
-        "exception-utils": [
-          "kairos",
-          "exception-utils"
-        ],
-        "flake-parts": [
-          "kairos",
-          "flake-parts"
-        ],
-        "fs-utils": [
-          "kairos",
-          "fs-utils"
-        ],
-        "nix-hs-utils": [
-          "kairos",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "kairos",
-          "nixpkgs"
-        ],
-        "smart-math": [
-          "kairos",
-          "smart-math"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796466838,
-        "narHash": "sha256-8reFUj6yQwRRwwKz8GFfVQf3k2LFKeTQNLytXkC+lSo=",
-        "owner": "tbidne",
-        "repo": "monad-effects",
-        "rev": "440ed4caab35eb0522444bbdf67ff24ce482a533",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "monad-effects",
-        "type": "github"
-      }
-    },
-    "monad-effects_3": {
-      "inputs": {
-        "algebra-simple": [
-          "navi",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "navi",
-          "bounds"
-        ],
-        "exception-utils": [
-          "navi",
-          "exception-utils"
-        ],
-        "flake-parts": [
-          "navi",
-          "flake-parts"
-        ],
-        "fs-utils": [
-          "navi",
-          "fs-utils"
-        ],
-        "nix-hs-utils": [
-          "navi",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "navi",
-          "nixpkgs"
-        ],
-        "smart-math": [
-          "navi",
+          "my-repos",
           "smart-math"
         ]
       },
@@ -1978,214 +553,102 @@
         "type": "github"
       }
     },
-    "monad-effects_4": {
+    "my-repos": {
       "inputs": {
-        "algebra-simple": [
-          "path-size",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "path-size",
-          "bounds"
-        ],
-        "exception-utils": [
-          "path-size",
-          "exception-utils"
-        ],
+        "algebra-simple": "algebra-simple",
+        "bounds": "bounds",
+        "cabal-monitor": "cabal-monitor",
+        "charon": "charon",
+        "effectful-libs": "effectful-libs",
+        "exception-utils": "exception-utils",
+        "flake-compat": "flake-compat",
         "flake-parts": [
-          "path-size",
           "flake-parts"
         ],
-        "fs-utils": [
-          "path-size",
-          "fs-utils"
-        ],
-        "nix-hs-utils": [
-          "path-size",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "path-size",
-          "nixpkgs"
-        ],
-        "smart-math": [
-          "path-size",
-          "smart-math"
-        ]
+        "flake-utils": "flake-utils",
+        "fs-utils": "fs-utils",
+        "git-search": "git-search",
+        "impact": "impact",
+        "kairos": "kairos",
+        "monad-effects": "monad-effects",
+        "navi": "navi",
+        "nix-hs-utils": "nix-hs-utils",
+        "nixpkgs": "nixpkgs",
+        "pacer": "pacer",
+        "path-size": "path-size",
+        "pythia": "pythia",
+        "relative-time": "relative-time",
+        "ringbearer": "ringbearer",
+        "shrun": "shrun",
+        "si-bytes": "si-bytes",
+        "smart-math": "smart-math",
+        "todo": "todo",
+        "unicode-grapheme": "unicode-grapheme"
       },
       "locked": {
-        "lastModified": 1796466838,
-        "narHash": "sha256-8reFUj6yQwRRwwKz8GFfVQf3k2LFKeTQNLytXkC+lSo=",
-        "owner": "tbidne",
-        "repo": "monad-effects",
-        "rev": "440ed4caab35eb0522444bbdf67ff24ce482a533",
-        "type": "github"
+        "path": "./subflakes/my-repos",
+        "type": "path"
       },
       "original": {
-        "owner": "tbidne",
-        "repo": "monad-effects",
-        "type": "github"
-      }
-    },
-    "monad-effects_5": {
-      "inputs": {
-        "algebra-simple": [
-          "pythia",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "pythia",
-          "bounds"
-        ],
-        "exception-utils": [
-          "pythia",
-          "exception-utils"
-        ],
-        "flake-parts": [
-          "pythia",
-          "flake-parts"
-        ],
-        "fs-utils": [
-          "pythia",
-          "fs-utils"
-        ],
-        "nix-hs-utils": [
-          "pythia",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "pythia",
-          "nixpkgs"
-        ],
-        "smart-math": [
-          "pythia",
-          "smart-math"
-        ]
+        "path": "./subflakes/my-repos",
+        "type": "path"
       },
-      "locked": {
-        "lastModified": 1796466838,
-        "narHash": "sha256-8reFUj6yQwRRwwKz8GFfVQf3k2LFKeTQNLytXkC+lSo=",
-        "owner": "tbidne",
-        "repo": "monad-effects",
-        "rev": "440ed4caab35eb0522444bbdf67ff24ce482a533",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "monad-effects",
-        "type": "github"
-      }
-    },
-    "monad-effects_6": {
-      "inputs": {
-        "algebra-simple": [
-          "shrun",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "shrun",
-          "bounds"
-        ],
-        "exception-utils": [
-          "shrun",
-          "exception-utils"
-        ],
-        "flake-parts": [
-          "shrun",
-          "flake-parts"
-        ],
-        "fs-utils": [
-          "shrun",
-          "fs-utils"
-        ],
-        "nix-hs-utils": [
-          "shrun",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "shrun",
-          "nixpkgs"
-        ],
-        "smart-math": [
-          "shrun",
-          "smart-math"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796677856,
-        "narHash": "sha256-s0xMjn3pwD72ekNoS6o/Dl0ddBvX2x6TneGU0oK3bUY=",
-        "owner": "tbidne",
-        "repo": "monad-effects",
-        "rev": "43a8a750688d334c45edeee9dd685764c9e5d82e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "monad-effects",
-        "type": "github"
-      }
-    },
-    "monad-effects_7": {
-      "inputs": {
-        "algebra-simple": [
-          "todo",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "todo",
-          "bounds"
-        ],
-        "exception-utils": [
-          "todo",
-          "exception-utils"
-        ],
-        "flake-parts": [
-          "todo",
-          "flake-parts"
-        ],
-        "fs-utils": [
-          "todo",
-          "fs-utils"
-        ],
-        "nix-hs-utils": [
-          "todo",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "todo",
-          "nixpkgs"
-        ],
-        "smart-math": "smart-math_8"
-      },
-      "locked": {
-        "lastModified": 1736979508,
-        "narHash": "sha256-RRwz1YYeM4xWDWubBbjnSDMnDaz+Bzue3XBL3XzhPrM=",
-        "owner": "tbidne",
-        "repo": "monad-effects",
-        "rev": "9e2258864a4c6a25d444eeeb915211d38a08fdf6",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "monad-effects",
-        "type": "github"
-      }
+      "parent": []
     },
     "navi": {
       "inputs": {
-        "algebra-simple": "algebra-simple_5",
-        "bounds": "bounds_5",
-        "exception-utils": "exception-utils_5",
-        "flake-parts": "flake-parts_5",
-        "fs-utils": "fs-utils_5",
-        "kairos": "kairos_2",
-        "monad-effects": "monad-effects_3",
-        "nix-hs-utils": "nix-hs-utils_5",
-        "nixpkgs": "nixpkgs_5",
-        "pythia": "pythia",
-        "relative-time": "relative-time_3",
-        "si-bytes": "si-bytes_2",
-        "smart-math": "smart-math_3"
+        "algebra-simple": [
+          "my-repos",
+          "algebra-simple"
+        ],
+        "bounds": [
+          "my-repos",
+          "bounds"
+        ],
+        "exception-utils": [
+          "my-repos",
+          "exception-utils"
+        ],
+        "flake-parts": [
+          "my-repos",
+          "flake-parts"
+        ],
+        "fs-utils": [
+          "my-repos",
+          "fs-utils"
+        ],
+        "kairos": [
+          "my-repos",
+          "kairos"
+        ],
+        "monad-effects": [
+          "my-repos",
+          "monad-effects"
+        ],
+        "nix-hs-utils": [
+          "my-repos",
+          "nix-hs-utils"
+        ],
+        "nixpkgs": [
+          "my-repos",
+          "nixpkgs"
+        ],
+        "pythia": [
+          "my-repos",
+          "pythia"
+        ],
+        "relative-time": [
+          "my-repos",
+          "relative-time"
+        ],
+        "si-bytes": [
+          "my-repos",
+          "si-bytes"
+        ],
+        "smart-math": [
+          "my-repos",
+          "smart-math"
+        ]
       },
       "locked": {
         "lastModified": 1796682096,
@@ -2216,155 +679,17 @@
         "type": "github"
       }
     },
-    "nix-hs-utils_10": {
-      "locked": {
-        "lastModified": 1730953801,
-        "narHash": "sha256-RGRGB7HWoD7iNyTEqylkIlmK1TrPH+o8Afl2jZngj9Q=",
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "rev": "413e36cdd878ae5dee8b581bb1bca77feb4700c8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "type": "github"
-      }
-    },
-    "nix-hs-utils_2": {
-      "locked": {
-        "lastModified": 1742030678,
-        "narHash": "sha256-2bNL8xwtwuwTSE6WrWBu6tg2MF8hhtZWJy/KrDqNchA=",
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "rev": "4ac2f27bad136886a3f8b2b3c76e1fa53f867cb1",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "type": "github"
-      }
-    },
-    "nix-hs-utils_3": {
-      "locked": {
-        "lastModified": 1796440343,
-        "narHash": "sha256-f4uZwFqHhL0DGgSaeoTgSP0dp3azxDBYc9WbKVOUf1s=",
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "rev": "527a7d7f585246e8f9ab86a0c1c9d6ca30f89dcb",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "type": "github"
-      }
-    },
-    "nix-hs-utils_4": {
-      "locked": {
-        "lastModified": 1796440343,
-        "narHash": "sha256-f4uZwFqHhL0DGgSaeoTgSP0dp3azxDBYc9WbKVOUf1s=",
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "rev": "527a7d7f585246e8f9ab86a0c1c9d6ca30f89dcb",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "type": "github"
-      }
-    },
-    "nix-hs-utils_5": {
-      "locked": {
-        "lastModified": 1796440343,
-        "narHash": "sha256-f4uZwFqHhL0DGgSaeoTgSP0dp3azxDBYc9WbKVOUf1s=",
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "rev": "527a7d7f585246e8f9ab86a0c1c9d6ca30f89dcb",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "type": "github"
-      }
-    },
-    "nix-hs-utils_6": {
-      "locked": {
-        "lastModified": 1796440343,
-        "narHash": "sha256-f4uZwFqHhL0DGgSaeoTgSP0dp3azxDBYc9WbKVOUf1s=",
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "rev": "527a7d7f585246e8f9ab86a0c1c9d6ca30f89dcb",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "type": "github"
-      }
-    },
-    "nix-hs-utils_7": {
-      "locked": {
-        "lastModified": 1796440343,
-        "narHash": "sha256-f4uZwFqHhL0DGgSaeoTgSP0dp3azxDBYc9WbKVOUf1s=",
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "rev": "527a7d7f585246e8f9ab86a0c1c9d6ca30f89dcb",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "type": "github"
-      }
-    },
-    "nix-hs-utils_8": {
-      "locked": {
-        "lastModified": 1796440343,
-        "narHash": "sha256-f4uZwFqHhL0DGgSaeoTgSP0dp3azxDBYc9WbKVOUf1s=",
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "rev": "527a7d7f585246e8f9ab86a0c1c9d6ca30f89dcb",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "type": "github"
-      }
-    },
-    "nix-hs-utils_9": {
-      "locked": {
-        "lastModified": 1796440343,
-        "narHash": "sha256-f4uZwFqHhL0DGgSaeoTgSP0dp3azxDBYc9WbKVOUf1s=",
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "rev": "527a7d7f585246e8f9ab86a0c1c9d6ca30f89dcb",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "nix-hs-utils",
-        "type": "github"
-      }
-    },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-        "type": "github"
+        "lastModified": 1796541329,
+        "narHash": "sha256-JrxHJS0a3/yfWFvNxtZHtzHxy4xkAbDoJtRHNwe8sEE=",
+        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1137158.f13cc2263db2/nixexprs.tar.zst"
       },
       "original": {
-        "owner": "nixos",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
       }
     },
     "nixpkgs-lib": {
@@ -2382,251 +707,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-lib_10": {
-      "locked": {
-        "lastModified": 1735774519,
-        "narHash": "sha256-CewEm1o2eVAnoqb6Ml+Qi9Gg/EfNAxbRx1lANGVyoLI=",
-        "type": "tarball",
-        "url": "https://github.com/NixOS/nixpkgs/archive/e9b51731911566bbf7e4895475a87fe06961de0b.tar.gz"
-      },
-      "original": {
-        "type": "tarball",
-        "url": "https://github.com/NixOS/nixpkgs/archive/e9b51731911566bbf7e4895475a87fe06961de0b.tar.gz"
-      }
-    },
-    "nixpkgs-lib_2": {
-      "locked": {
-        "lastModified": 1754788789,
-        "narHash": "sha256-x2rJ+Ovzq0sCMpgfgGaaqgBSwY+LST+WbZ6TytnT9Rk=",
-        "owner": "nix-community",
-        "repo": "nixpkgs.lib",
-        "rev": "a73b9c743612e4244d865a2fdee11865283c04e6",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-community",
-        "repo": "nixpkgs.lib",
-        "type": "github"
-      }
-    },
-    "nixpkgs-lib_3": {
-      "locked": {
-        "lastModified": 1795928076,
-        "narHash": "sha256-2/n+aJ69nHqhMh3//zNOzohEu5bI29vtIhtXQ6Cns3M=",
-        "owner": "nix-community",
-        "repo": "nixpkgs.lib",
-        "rev": "052e13f3a0d2defdd6ac5024c21fc127d1da09ee",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-community",
-        "repo": "nixpkgs.lib",
-        "type": "github"
-      }
-    },
-    "nixpkgs-lib_4": {
-      "locked": {
-        "lastModified": 1795928076,
-        "narHash": "sha256-2/n+aJ69nHqhMh3//zNOzohEu5bI29vtIhtXQ6Cns3M=",
-        "owner": "nix-community",
-        "repo": "nixpkgs.lib",
-        "rev": "052e13f3a0d2defdd6ac5024c21fc127d1da09ee",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-community",
-        "repo": "nixpkgs.lib",
-        "type": "github"
-      }
-    },
-    "nixpkgs-lib_5": {
-      "locked": {
-        "lastModified": 1795928076,
-        "narHash": "sha256-2/n+aJ69nHqhMh3//zNOzohEu5bI29vtIhtXQ6Cns3M=",
-        "owner": "nix-community",
-        "repo": "nixpkgs.lib",
-        "rev": "052e13f3a0d2defdd6ac5024c21fc127d1da09ee",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-community",
-        "repo": "nixpkgs.lib",
-        "type": "github"
-      }
-    },
-    "nixpkgs-lib_6": {
-      "locked": {
-        "lastModified": 1795928076,
-        "narHash": "sha256-2/n+aJ69nHqhMh3//zNOzohEu5bI29vtIhtXQ6Cns3M=",
-        "owner": "nix-community",
-        "repo": "nixpkgs.lib",
-        "rev": "052e13f3a0d2defdd6ac5024c21fc127d1da09ee",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-community",
-        "repo": "nixpkgs.lib",
-        "type": "github"
-      }
-    },
-    "nixpkgs-lib_7": {
-      "locked": {
-        "lastModified": 1795928076,
-        "narHash": "sha256-2/n+aJ69nHqhMh3//zNOzohEu5bI29vtIhtXQ6Cns3M=",
-        "owner": "nix-community",
-        "repo": "nixpkgs.lib",
-        "rev": "052e13f3a0d2defdd6ac5024c21fc127d1da09ee",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-community",
-        "repo": "nixpkgs.lib",
-        "type": "github"
-      }
-    },
-    "nixpkgs-lib_8": {
-      "locked": {
-        "lastModified": 1795928076,
-        "narHash": "sha256-2/n+aJ69nHqhMh3//zNOzohEu5bI29vtIhtXQ6Cns3M=",
-        "owner": "nix-community",
-        "repo": "nixpkgs.lib",
-        "rev": "052e13f3a0d2defdd6ac5024c21fc127d1da09ee",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-community",
-        "repo": "nixpkgs.lib",
-        "type": "github"
-      }
-    },
-    "nixpkgs-lib_9": {
-      "locked": {
-        "lastModified": 1795928076,
-        "narHash": "sha256-2/n+aJ69nHqhMh3//zNOzohEu5bI29vtIhtXQ6Cns3M=",
-        "owner": "nix-community",
-        "repo": "nixpkgs.lib",
-        "rev": "052e13f3a0d2defdd6ac5024c21fc127d1da09ee",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-community",
-        "repo": "nixpkgs.lib",
-        "type": "github"
-      }
-    },
-    "nixpkgs_10": {
-      "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_11": {
-      "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_12": {
-      "locked": {
-        "lastModified": 1736883708,
-        "narHash": "sha256-uQ+NQ0/xYU0N1CnXsa2zghgNaOPxWpMJXSUJJ9W7140=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "eb62e6aa39ea67e0b8018ba8ea077efe65807dc8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "nixpkgs_2": {
-      "locked": {
-        "lastModified": 1761373498,
-        "narHash": "sha256-Q/uhWNvd7V7k1H1ZPMy/vkx3F8C13ZcdrKjO7Jv7v0c=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "6a08e6bb4e46ff7fcbb53d409b253f6bad8a28ce",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_3": {
-      "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_4": {
-      "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_5": {
-      "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_6": {
       "locked": {
         "lastModified": 1796541329,
         "narHash": "sha256-JrxHJS0a3/yfWFvNxtZHtzHxy4xkAbDoJtRHNwe8sEE=",
@@ -2639,65 +720,21 @@
         "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
       }
     },
-    "nixpkgs_7": {
-      "locked": {
-        "lastModified": 1795085501,
-        "narHash": "sha256-S5keGWzaKpuXo9MNoIC2FfTIuTyTnx8P4NhYJMEsTLI=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_8": {
-      "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_9": {
-      "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "nur": {
       "inputs": {
-        "flake-parts": "flake-parts_6",
-        "nixpkgs": "nixpkgs_7"
+        "flake-parts": [
+          "flake-parts"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ]
       },
       "locked": {
-        "lastModified": 1795202565,
-        "narHash": "sha256-70NUazCW7gVsHe53f9ptfJb+4CetdN0CizM9tori2jU=",
+        "lastModified": 1796937259,
+        "narHash": "sha256-sta6Booj0XPOsuiZkzTMmOWTt0hfcKQQ3ugTmcSgYSA=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "aa3ccac2b12a5dbcc865ff87b0e7788356ed55ff",
+        "rev": "941c1f4d5b745048ef0ed3db903996b3b1d1cd44",
         "type": "github"
       },
       "original": {
@@ -2708,16 +745,46 @@
     },
     "pacer": {
       "inputs": {
-        "algebra-simple": "algebra-simple_6",
-        "bounds": "bounds_6",
-        "effectful-libs": "effectful-libs_3",
-        "exception-utils": "exception-utils_6",
-        "flake-parts": "flake-parts_7",
-        "fs-utils": "fs-utils_6",
-        "nix-hs-utils": "nix-hs-utils_6",
-        "nixpkgs": "nixpkgs_8",
-        "relative-time": "relative-time_4",
-        "smart-math": "smart-math_4"
+        "algebra-simple": [
+          "my-repos",
+          "algebra-simple"
+        ],
+        "bounds": [
+          "my-repos",
+          "bounds"
+        ],
+        "effectful-libs": [
+          "my-repos",
+          "effectful-libs"
+        ],
+        "exception-utils": [
+          "my-repos",
+          "exception-utils"
+        ],
+        "flake-parts": [
+          "my-repos",
+          "flake-parts"
+        ],
+        "fs-utils": [
+          "my-repos",
+          "fs-utils"
+        ],
+        "nix-hs-utils": [
+          "my-repos",
+          "nix-hs-utils"
+        ],
+        "nixpkgs": [
+          "my-repos",
+          "nixpkgs"
+        ],
+        "relative-time": [
+          "my-repos",
+          "relative-time"
+        ],
+        "smart-math": [
+          "my-repos",
+          "smart-math"
+        ]
       },
       "locked": {
         "lastModified": 1796859647,
@@ -2729,7 +796,6 @@
       },
       "original": {
         "owner": "tbidne",
-        "ref": "main",
         "repo": "pacer",
         "type": "github"
       }
@@ -2737,74 +803,49 @@
     "path-size": {
       "inputs": {
         "algebra-simple": [
-          "charon",
+          "my-repos",
           "algebra-simple"
         ],
         "bounds": [
-          "charon",
+          "my-repos",
           "bounds"
         ],
         "exception-utils": [
-          "charon",
+          "my-repos",
           "exception-utils"
         ],
         "flake-parts": [
-          "charon",
+          "my-repos",
           "flake-parts"
         ],
         "fs-utils": [
-          "charon",
+          "my-repos",
           "fs-utils"
         ],
         "monad-effects": [
-          "charon",
+          "my-repos",
           "monad-effects"
         ],
         "nix-hs-utils": [
-          "charon",
+          "my-repos",
           "nix-hs-utils"
         ],
         "nixpkgs": [
-          "charon",
+          "my-repos",
           "nixpkgs"
         ],
         "si-bytes": [
-          "charon",
+          "my-repos",
           "si-bytes"
         ],
         "smart-math": [
-          "charon",
+          "my-repos",
           "smart-math"
         ],
-        "unicode-grapheme": "unicode-grapheme"
-      },
-      "locked": {
-        "lastModified": 1761624955,
-        "narHash": "sha256-XVAeDpATNFEoyd1UkXWI3lrc/z11gNh2EcMaK4M/5TA=",
-        "owner": "tbidne",
-        "repo": "path-size",
-        "rev": "885db1fefabe4eb070b7745e7f818216730aa552",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "path-size",
-        "type": "github"
-      }
-    },
-    "path-size_2": {
-      "inputs": {
-        "algebra-simple": "algebra-simple_7",
-        "bounds": "bounds_7",
-        "exception-utils": "exception-utils_7",
-        "flake-parts": "flake-parts_8",
-        "fs-utils": "fs-utils_7",
-        "monad-effects": "monad-effects_4",
-        "nix-hs-utils": "nix-hs-utils_7",
-        "nixpkgs": "nixpkgs_9",
-        "si-bytes": "si-bytes_3",
-        "smart-math": "smart-math_5",
-        "unicode-grapheme": "unicode-grapheme_3"
+        "unicode-grapheme": [
+          "my-repos",
+          "unicode-grapheme"
+        ]
       },
       "locked": {
         "lastModified": 1796599853,
@@ -2846,47 +887,47 @@
     "pythia": {
       "inputs": {
         "algebra-simple": [
-          "navi",
+          "my-repos",
           "algebra-simple"
         ],
         "bounds": [
-          "navi",
+          "my-repos",
           "bounds"
         ],
         "exception-utils": [
-          "navi",
+          "my-repos",
           "exception-utils"
         ],
         "flake-parts": [
-          "navi",
+          "my-repos",
           "flake-parts"
         ],
         "fs-utils": [
-          "navi",
+          "my-repos",
           "fs-utils"
         ],
         "kairos": [
-          "navi",
+          "my-repos",
           "kairos"
         ],
         "monad-effects": [
-          "navi",
+          "my-repos",
           "monad-effects"
         ],
         "nix-hs-utils": [
-          "navi",
+          "my-repos",
           "nix-hs-utils"
         ],
         "nixpkgs": [
-          "navi",
+          "my-repos",
           "nixpkgs"
         ],
         "si-bytes": [
-          "navi",
+          "my-repos",
           "si-bytes"
         ],
         "smart-math": [
-          "navi",
+          "my-repos",
           "smart-math"
         ]
       },
@@ -2904,231 +945,26 @@
         "type": "github"
       }
     },
-    "pythia_2": {
-      "inputs": {
-        "algebra-simple": "algebra-simple_8",
-        "bounds": "bounds_8",
-        "exception-utils": "exception-utils_8",
-        "flake-parts": "flake-parts_9",
-        "fs-utils": "fs-utils_8",
-        "kairos": "kairos_3",
-        "monad-effects": "monad-effects_5",
-        "nix-hs-utils": "nix-hs-utils_8",
-        "nixpkgs": "nixpkgs_10",
-        "si-bytes": "si-bytes_4",
-        "smart-math": "smart-math_6"
-      },
-      "locked": {
-        "lastModified": 1796619548,
-        "narHash": "sha256-5dfDL6oq2qO1WwRrxgl3VviB2x5lpczYm/RXahTkrTU=",
-        "owner": "tbidne",
-        "repo": "pythia",
-        "rev": "2875fd01072a251479decc0f252d0663367cfcce",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "pythia",
-        "type": "github"
-      }
-    },
-    "refined-extras": {
-      "inputs": {
-        "flake-parts": [
-          "todo",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "todo",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "todo",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1736913694,
-        "narHash": "sha256-V9WKKJcPCQjLVGOb8/N3psyUldlfS0pZrN/CM0taWPc=",
-        "owner": "tbidne",
-        "repo": "refined-extras",
-        "rev": "6b7dc1fa1eec38604ba1be032d28787c2a2d2216",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "refined-extras",
-        "type": "github"
-      }
-    },
     "relative-time": {
       "inputs": {
         "algebra-simple": [
-          "cabal-monitor",
+          "my-repos",
           "algebra-simple"
         ],
         "bounds": [
-          "cabal-monitor",
+          "my-repos",
           "bounds"
         ],
         "flake-parts": [
-          "cabal-monitor",
+          "my-repos",
           "flake-parts"
         ],
         "nix-hs-utils": [
-          "cabal-monitor",
+          "my-repos",
           "nix-hs-utils"
         ],
         "nixpkgs": [
-          "cabal-monitor",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796463950,
-        "narHash": "sha256-aedEL1RN0M3dRRHMS4F0MMol4PEnfdHhb+R95x0nx2g=",
-        "owner": "tbidne",
-        "repo": "relative-time",
-        "rev": "3b075bad3d8d2ab3dab3a7dde1050a96a098720d",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "relative-time",
-        "type": "github"
-      }
-    },
-    "relative-time_2": {
-      "inputs": {
-        "algebra-simple": [
-          "git-search",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "git-search",
-          "bounds"
-        ],
-        "flake-parts": [
-          "git-search",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "git-search",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "git-search",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796463950,
-        "narHash": "sha256-aedEL1RN0M3dRRHMS4F0MMol4PEnfdHhb+R95x0nx2g=",
-        "owner": "tbidne",
-        "repo": "relative-time",
-        "rev": "3b075bad3d8d2ab3dab3a7dde1050a96a098720d",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "relative-time",
-        "type": "github"
-      }
-    },
-    "relative-time_3": {
-      "inputs": {
-        "algebra-simple": [
-          "navi",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "navi",
-          "bounds"
-        ],
-        "flake-parts": [
-          "navi",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "navi",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "navi",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796463950,
-        "narHash": "sha256-aedEL1RN0M3dRRHMS4F0MMol4PEnfdHhb+R95x0nx2g=",
-        "owner": "tbidne",
-        "repo": "relative-time",
-        "rev": "3b075bad3d8d2ab3dab3a7dde1050a96a098720d",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "relative-time",
-        "type": "github"
-      }
-    },
-    "relative-time_4": {
-      "inputs": {
-        "algebra-simple": [
-          "pacer",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "pacer",
-          "bounds"
-        ],
-        "flake-parts": [
-          "pacer",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "pacer",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "pacer",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796463950,
-        "narHash": "sha256-aedEL1RN0M3dRRHMS4F0MMol4PEnfdHhb+R95x0nx2g=",
-        "owner": "tbidne",
-        "repo": "relative-time",
-        "rev": "3b075bad3d8d2ab3dab3a7dde1050a96a098720d",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "relative-time",
-        "type": "github"
-      }
-    },
-    "relative-time_5": {
-      "inputs": {
-        "algebra-simple": [
-          "shrun",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "shrun",
-          "bounds"
-        ],
-        "flake-parts": [
-          "shrun",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "shrun",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "shrun",
+          "my-repos",
           "nixpkgs"
         ]
       },
@@ -3148,9 +984,16 @@
     },
     "ringbearer": {
       "inputs": {
-        "flake-compat": "flake-compat_2",
-        "flake-utils": "flake-utils_2",
+        "flake-compat": [
+          "my-repos",
+          "flake-compat"
+        ],
+        "flake-utils": [
+          "my-repos",
+          "flake-utils"
+        ],
         "nixpkgs": [
+          "my-repos",
           "nixpkgs"
         ]
       },
@@ -3171,38 +1014,61 @@
     },
     "root": {
       "inputs": {
-        "cabal-monitor": "cabal-monitor",
         "catpuppucin": "catpuppucin",
-        "charon": "charon",
-        "git-search": "git-search",
+        "flake-parts": "flake-parts",
         "home-manager": "home-manager",
-        "impact": "impact",
-        "kairos": "kairos",
-        "navi": "navi",
-        "nixpkgs": "nixpkgs_6",
+        "my-repos": "my-repos",
+        "nixpkgs": "nixpkgs_2",
         "nur": "nur",
-        "pacer": "pacer",
-        "path-size": "path-size_2",
-        "plasma-manager": "plasma-manager",
-        "pythia": "pythia_2",
-        "ringbearer": "ringbearer",
-        "shrun": "shrun",
-        "todo": "todo"
+        "plasma-manager": "plasma-manager"
       }
     },
     "shrun": {
       "inputs": {
-        "algebra-simple": "algebra-simple_9",
-        "bounds": "bounds_9",
-        "exception-utils": "exception-utils_9",
-        "flake-parts": "flake-parts_10",
-        "fs-utils": "fs-utils_9",
-        "monad-effects": "monad-effects_6",
-        "nix-hs-utils": "nix-hs-utils_9",
-        "nixpkgs": "nixpkgs_11",
-        "relative-time": "relative-time_5",
-        "si-bytes": "si-bytes_5",
-        "smart-math": "smart-math_7"
+        "algebra-simple": [
+          "my-repos",
+          "algebra-simple"
+        ],
+        "bounds": [
+          "my-repos",
+          "bounds"
+        ],
+        "exception-utils": [
+          "my-repos",
+          "exception-utils"
+        ],
+        "flake-parts": [
+          "my-repos",
+          "flake-parts"
+        ],
+        "fs-utils": [
+          "my-repos",
+          "fs-utils"
+        ],
+        "monad-effects": [
+          "my-repos",
+          "monad-effects"
+        ],
+        "nix-hs-utils": [
+          "my-repos",
+          "nix-hs-utils"
+        ],
+        "nixpkgs": [
+          "my-repos",
+          "nixpkgs"
+        ],
+        "relative-time": [
+          "my-repos",
+          "relative-time"
+        ],
+        "si-bytes": [
+          "my-repos",
+          "si-bytes"
+        ],
+        "smart-math": [
+          "my-repos",
+          "smart-math"
+        ]
       },
       "locked": {
         "lastModified": 1796699541,
@@ -3221,171 +1087,23 @@
     "si-bytes": {
       "inputs": {
         "algebra-simple": [
-          "charon",
+          "my-repos",
           "algebra-simple"
         ],
         "bounds": [
-          "charon",
+          "my-repos",
           "bounds"
         ],
         "flake-parts": [
-          "charon",
+          "my-repos",
           "flake-parts"
         ],
         "nix-hs-utils": [
-          "charon",
+          "my-repos",
           "nix-hs-utils"
         ],
         "nixpkgs": [
-          "charon",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1746482377,
-        "narHash": "sha256-vFkMuKQwOTLHQnG0bs6e3eIQz5soHZDGQygDFlnIIUE=",
-        "owner": "tbidne",
-        "repo": "si-bytes",
-        "rev": "baf98b6945e32fc48b2e31e72ab3abaa966c4115",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "si-bytes",
-        "type": "github"
-      }
-    },
-    "si-bytes_2": {
-      "inputs": {
-        "algebra-simple": [
-          "navi",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "navi",
-          "bounds"
-        ],
-        "flake-parts": [
-          "navi",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "navi",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "navi",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796496196,
-        "narHash": "sha256-cDV8iTG2j9RiqSSF4YNe9zokDVuvSlFMJYaZ95HoZGY=",
-        "owner": "tbidne",
-        "repo": "si-bytes",
-        "rev": "3e12b4b2b5970eb7c46d6065f2d6b5f748f2052e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "si-bytes",
-        "type": "github"
-      }
-    },
-    "si-bytes_3": {
-      "inputs": {
-        "algebra-simple": [
-          "path-size",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "path-size",
-          "bounds"
-        ],
-        "flake-parts": [
-          "path-size",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "path-size",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "path-size",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796496196,
-        "narHash": "sha256-cDV8iTG2j9RiqSSF4YNe9zokDVuvSlFMJYaZ95HoZGY=",
-        "owner": "tbidne",
-        "repo": "si-bytes",
-        "rev": "3e12b4b2b5970eb7c46d6065f2d6b5f748f2052e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "si-bytes",
-        "type": "github"
-      }
-    },
-    "si-bytes_4": {
-      "inputs": {
-        "algebra-simple": [
-          "pythia",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "pythia",
-          "bounds"
-        ],
-        "flake-parts": [
-          "pythia",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "pythia",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "pythia",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796496196,
-        "narHash": "sha256-cDV8iTG2j9RiqSSF4YNe9zokDVuvSlFMJYaZ95HoZGY=",
-        "owner": "tbidne",
-        "repo": "si-bytes",
-        "rev": "3e12b4b2b5970eb7c46d6065f2d6b5f748f2052e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "si-bytes",
-        "type": "github"
-      }
-    },
-    "si-bytes_5": {
-      "inputs": {
-        "algebra-simple": [
-          "shrun",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "shrun",
-          "bounds"
-        ],
-        "flake-parts": [
-          "shrun",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "shrun",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "shrun",
+          "my-repos",
           "nixpkgs"
         ]
       },
@@ -3406,60 +1124,23 @@
     "smart-math": {
       "inputs": {
         "algebra-simple": [
-          "charon",
+          "my-repos",
           "algebra-simple"
         ],
         "bounds": [
-          "charon",
+          "my-repos",
           "bounds"
         ],
         "flake-parts": [
-          "charon",
+          "my-repos",
           "flake-parts"
         ],
         "nix-hs-utils": [
-          "charon",
+          "my-repos",
           "nix-hs-utils"
         ],
         "nixpkgs": [
-          "charon",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1759615559,
-        "narHash": "sha256-vQ0ZSZtDAaIopF47Er/BmsosjAK8vKKTY66el3lET8I=",
-        "owner": "tbidne",
-        "repo": "smart-math",
-        "rev": "4e10a4134f825ba825113955bb97be7f7e28ad6e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "smart-math",
-        "type": "github"
-      }
-    },
-    "smart-math_2": {
-      "inputs": {
-        "algebra-simple": [
-          "kairos",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "kairos",
-          "bounds"
-        ],
-        "flake-parts": [
-          "kairos",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "kairos",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "kairos",
+          "my-repos",
           "nixpkgs"
         ]
       },
@@ -3477,251 +1158,66 @@
         "type": "github"
       }
     },
-    "smart-math_3": {
-      "inputs": {
-        "algebra-simple": [
-          "navi",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "navi",
-          "bounds"
-        ],
-        "flake-parts": [
-          "navi",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "navi",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "navi",
-          "nixpkgs"
-        ]
-      },
+    "systems": {
       "locked": {
-        "lastModified": 1796463873,
-        "narHash": "sha256-rAzfGffoOqQd/CPzcBVQo4yCjonkdHb7WxYe0i4bZBg=",
-        "owner": "tbidne",
-        "repo": "smart-math",
-        "rev": "bc210384efc6d3c040b011c5b58b941285c6c607",
+        "lastModified": 1791244623,
+        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
         "type": "github"
       },
       "original": {
-        "owner": "tbidne",
-        "repo": "smart-math",
-        "type": "github"
-      }
-    },
-    "smart-math_4": {
-      "inputs": {
-        "algebra-simple": [
-          "pacer",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "pacer",
-          "bounds"
-        ],
-        "flake-parts": [
-          "pacer",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "pacer",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "pacer",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796463873,
-        "narHash": "sha256-rAzfGffoOqQd/CPzcBVQo4yCjonkdHb7WxYe0i4bZBg=",
-        "owner": "tbidne",
-        "repo": "smart-math",
-        "rev": "bc210384efc6d3c040b011c5b58b941285c6c607",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "smart-math",
-        "type": "github"
-      }
-    },
-    "smart-math_5": {
-      "inputs": {
-        "algebra-simple": [
-          "path-size",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "path-size",
-          "bounds"
-        ],
-        "flake-parts": [
-          "path-size",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "path-size",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "path-size",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796463873,
-        "narHash": "sha256-rAzfGffoOqQd/CPzcBVQo4yCjonkdHb7WxYe0i4bZBg=",
-        "owner": "tbidne",
-        "repo": "smart-math",
-        "rev": "bc210384efc6d3c040b011c5b58b941285c6c607",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "smart-math",
-        "type": "github"
-      }
-    },
-    "smart-math_6": {
-      "inputs": {
-        "algebra-simple": [
-          "pythia",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "pythia",
-          "bounds"
-        ],
-        "flake-parts": [
-          "pythia",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "pythia",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "pythia",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796463873,
-        "narHash": "sha256-rAzfGffoOqQd/CPzcBVQo4yCjonkdHb7WxYe0i4bZBg=",
-        "owner": "tbidne",
-        "repo": "smart-math",
-        "rev": "bc210384efc6d3c040b011c5b58b941285c6c607",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "smart-math",
-        "type": "github"
-      }
-    },
-    "smart-math_7": {
-      "inputs": {
-        "algebra-simple": [
-          "shrun",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "shrun",
-          "bounds"
-        ],
-        "flake-parts": [
-          "shrun",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "shrun",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "shrun",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796463873,
-        "narHash": "sha256-rAzfGffoOqQd/CPzcBVQo4yCjonkdHb7WxYe0i4bZBg=",
-        "owner": "tbidne",
-        "repo": "smart-math",
-        "rev": "bc210384efc6d3c040b011c5b58b941285c6c607",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "smart-math",
-        "type": "github"
-      }
-    },
-    "smart-math_8": {
-      "inputs": {
-        "algebra-simple": [
-          "todo",
-          "monad-effects",
-          "algebra-simple"
-        ],
-        "bounds": [
-          "todo",
-          "monad-effects",
-          "bounds"
-        ],
-        "flake-parts": [
-          "todo",
-          "monad-effects",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "todo",
-          "monad-effects",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "todo",
-          "monad-effects",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1736917973,
-        "narHash": "sha256-Pk2WMjKyYF9OG/aJOva2rYQuBLP/4qKtoRBCXNTzLG8=",
-        "owner": "tbidne",
-        "repo": "smart-math",
-        "rev": "d1b9dceac83d677f55798cee2c98b0fc1f54e6f9",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "smart-math",
+        "owner": "nix-systems",
+        "repo": "default",
         "type": "github"
       }
     },
     "todo": {
       "inputs": {
-        "algebra-simple": "algebra-simple_10",
-        "bounds": "bounds_10",
-        "exception-utils": "exception-utils_10",
-        "flake-parts": "flake-parts_11",
-        "fs-utils": "fs-utils_10",
-        "monad-effects": "monad-effects_7",
-        "nix-hs-utils": "nix-hs-utils_10",
-        "nixpkgs": "nixpkgs_12",
-        "refined-extras": "refined-extras"
+        "algebra-simple": [
+          "my-repos",
+          "algebra-simple"
+        ],
+        "bounds": [
+          "my-repos",
+          "bounds"
+        ],
+        "exception-utils": [
+          "my-repos",
+          "exception-utils"
+        ],
+        "flake-parts": [
+          "my-repos",
+          "flake-parts"
+        ],
+        "fs-utils": [
+          "my-repos",
+          "fs-utils"
+        ],
+        "monad-effects": [
+          "my-repos",
+          "monad-effects"
+        ],
+        "nix-hs-utils": [
+          "my-repos",
+          "nix-hs-utils"
+        ],
+        "nixpkgs": [
+          "my-repos",
+          "nixpkgs"
+        ],
+        "smart-math": [
+          "my-repos",
+          "smart-math"
+        ]
       },
       "locked": {
-        "lastModified": 1737081880,
-        "narHash": "sha256-IluLkr7WyuCEct2BOQvcvaoA+tx8hKYTBPUeWFBrYqA=",
+        "lastModified": 1796935985,
+        "narHash": "sha256-bN2nKuRJnLcW6s+l4CkQ6yI7IjqDkYVLfPKrNT322WY=",
         "owner": "tbidne",
         "repo": "todo",
-        "rev": "6172a07e41bee5e257bdc87ced3da131ba90b6e5",
+        "rev": "725eb1da37982504f9e43f57d636f481f4579f69",
         "type": "github"
       },
       "original": {
@@ -3733,76 +1229,15 @@
     "unicode-grapheme": {
       "inputs": {
         "flake-parts": [
-          "charon",
-          "path-size",
+          "my-repos",
           "flake-parts"
         ],
         "nix-hs-utils": [
-          "charon",
-          "path-size",
+          "my-repos",
           "nix-hs-utils"
         ],
         "nixpkgs": [
-          "charon",
-          "path-size",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1761599807,
-        "narHash": "sha256-X1Mj36ZAE3Gto48iYUFDzinqMarrm+ogK0wSqUlB+W0=",
-        "owner": "tbidne",
-        "repo": "unicode-grapheme",
-        "rev": "70e96416ac1062c9122aae781f12805444a01ca9",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "unicode-grapheme",
-        "type": "github"
-      }
-    },
-    "unicode-grapheme_2": {
-      "inputs": {
-        "flake-parts": [
-          "charon",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "charon",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "charon",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1761599807,
-        "narHash": "sha256-X1Mj36ZAE3Gto48iYUFDzinqMarrm+ogK0wSqUlB+W0=",
-        "owner": "tbidne",
-        "repo": "unicode-grapheme",
-        "rev": "70e96416ac1062c9122aae781f12805444a01ca9",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tbidne",
-        "repo": "unicode-grapheme",
-        "type": "github"
-      }
-    },
-    "unicode-grapheme_3": {
-      "inputs": {
-        "flake-parts": [
-          "path-size",
-          "flake-parts"
-        ],
-        "nix-hs-utils": [
-          "path-size",
-          "nix-hs-utils"
-        ],
-        "nixpkgs": [
-          "path-size",
+          "my-repos",
           "nixpkgs"
         ]
       },

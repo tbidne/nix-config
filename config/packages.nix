@@ -57,16 +57,16 @@
     ifuse
 
     # my projects
-    (inputs.src2pkg inputs.cabal-monitor)
-    (inputs.src2pkg inputs.charon)
-    (inputs.src2pkg inputs.git-search)
-    (inputs.src2pkg inputs.kairos)
-    (inputs.src2pkg inputs.navi)
-    (inputs.src2pkg inputs.pacer)
-    (inputs.src2pkg inputs.path-size)
-    (inputs.src2pkg inputs.pythia)
-    (inputs.src2pkg inputs.shrun)
-    (inputs.src2pkg inputs.todo)
+    (inputs.mkMyRepoPkg "cabal-monitor")
+    (inputs.mkMyRepoPkg "charon")
+    (inputs.mkMyRepoPkg "git-search")
+    (inputs.mkMyRepoPkg "kairos")
+    (inputs.mkMyRepoPkg "navi")
+    (inputs.mkMyRepoPkg "pacer")
+    (inputs.mkMyRepoPkg "path-size")
+    (inputs.mkMyRepoPkg "pythia")
+    (inputs.mkMyRepoPkg "shrun")
+    (inputs.mkMyRepoPkg "todo")
 
     # network utils
     tcpdump
