@@ -29,6 +29,18 @@ in
   # screenlocker settings). Changing the wallpaper to a local, static image
   # seems to have 'fixed' the issue.
 
+  # NOTE: Second issue w/ kscreenlocker: upon resuming from a locked screen,
+  # i could not unlock the screen w/ my password, even though it was correct.
+  # There do not seem to be any nixpkgs issues, and google suggests it's a
+  # a race condition or something else w/ dbus. Some logs:
+  #
+  #   - DBus worker not initialized, cannot authenticate yet.
+  #   - Received prompt response, but no pending prompt was found!
+  #
+  # What 'fixed it', was 'switching user', then logging in w/ my password.
+  # That worked, and thankfully my session was saved. I don't know if
+  # this is a random issue or it suddenly appeared when I updated nixpkgs.
+
   services.desktopManager.plasma6 = {
     enable = true;
   };
