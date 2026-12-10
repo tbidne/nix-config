@@ -28,6 +28,7 @@
     # my repos
     cabal-monitor.url = "github:tbidne/cabal-monitor";
     charon.url = "github:tbidne/charon";
+    git-search.url = "github:tbidne/git-search";
     kairos.url = "github:tbidne/kairos";
     pacer.url = "github:tbidne/pacer/main";
     path-size.url = "github:tbidne/path-size";

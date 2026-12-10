@@ -38,6 +38,7 @@
       # Load completions for my projects
       . <(cabal-monitor --bash-completion-script `which cabal-monitor`)
       . <(charon --bash-completion-script `which charon`)
+      . <(git-search --bash-completion-script `which git-search`)
       . <(kairos --bash-completion-script `which kairos`)
       . <(pacer --bash-completion-script `which pacer`)
       . <(path-size --bash-completion-script `which path-size`)
